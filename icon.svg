@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>Kobalt Take Control</title>
+  <!-- Square on purpose: the mod manager rounds the corners itself. -->
+  <rect width="256" height="256" fill="#0d1512"/>
+  <g fill="none" stroke-width="17">
+    <path stroke="#f2a93b" d="M37.500 152.300 A93.700 93.700 0 0 1 195.700 63.700"/>
+    <path stroke="#8fe3a8" d="M218.500 103.700 A93.700 93.700 0 0 1 60.300 192.300"/>
+  </g>
+  <path fill="#f2a93b" d="M215 85 L209 45 L175 79 Z"/>
+  <path fill="#8fe3a8" d="M41 171 L47 211 L81 177 Z"/>
+  <g fill="#f1f5f2">
+    <circle cx="128" cy="96" r="21"/>
+    <path d="M121 112 H135 V146 H153 A10 10 0 0 1 163 156 V172 H93 V156 A10 10 0 0 1 103 146 H121 Z"/>
+  </g>
+</svg>
