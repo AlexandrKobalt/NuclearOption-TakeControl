@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <title>Kobalt Take Control</title>
-  <!-- Square on purpose: the mod manager rounds the corners itself. -->
-  <rect width="256" height="256" fill="#0d1512"/>
+  <!-- icon.png has square corners (no rx): the mod manager rounds them itself. -->
+  <rect width="256" height="256" rx="44" fill="#0d1512"/>
   <g fill="none" stroke-width="17">
     <path stroke="#f2a93b" d="M37.500 152.300 A93.700 93.700 0 0 1 195.700 63.700"/>
     <path stroke="#8fe3a8" d="M218.500 103.700 A93.700 93.700 0 0 1 60.300 192.300"/>
